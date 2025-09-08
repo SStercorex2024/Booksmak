@@ -1,0 +1,17 @@
+:root {
+  --color-bg: #ffffff;
+  --color-fg: #1c1c1c;
+  --color-accent: #4d5e55
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  font-size: 14px;
+  color: var(--color-accent);
+}
+
